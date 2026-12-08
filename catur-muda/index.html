@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CaturMuda — Arena Catur Anak Muda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 21H5l1.5-4h11L19 21z" />
+            <path d="M8 17c0-4 2-6 4-8l-1-3 3-2 2 2c2 2 2 6 0 9l1 2" />
+            <circle cx="13" cy="7" r="0.8" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">Catur<span>Muda</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#alasan">Kenapa Catur?</a>
+        <a href="#puzzle">Mini Puzzle</a>
+        <a href="#event">Event</a>
+        <a href="#gabung" class="btn btn-sm btn-primary">Gabung Gratis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Komunitas Catur Gen Z • Indonesia</span>
+          <h1>
+            Bukan Sekadar Papan 64 Kotak.
+            <span class="accent">Ini Arena Adu Taktik.</span>
+          </h1>
+          <p class="hero-desc">
+            Lupakan kesan catur yang kaku. Di <strong>CaturMuda</strong>, kamu bisa main blitz
+            sambil ngopi, ketemu teman baru, asah fokus, dan naik level dari pemula sampai jago
+            taktik tanpa perlu sungkan.
+          </p>
+          <div class="hero-actions">
+            <a href="#puzzle" class="btn btn-primary">Coba Tantangan 1 Langkah</a>
+            <a href="#event" class="btn btn-outline">Lihat Jadwal Mabar</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>1.200+</strong>
+              <span>Anggota Aktif</span>
+            </div>
+            <div class="stat-item">
+              <strong>24+</strong>
+              <span>Mabar / Bulan</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Ramah Pemula</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Pratinjau suasana pertandingan blitz">
+          <div class="match-card">
+            <div class="match-header">
+              <span class="live-dot"></span>
+              <span>BLITZ 3+2 • COFFEE &amp; CHESS</span>
+            </div>
+            <div class="player-row">
+              <div class="player-info">
+                <div class="avatar">R</div>
+                <div>
+                  <strong>Raka_21</strong>
+                  <small>Elo 1150</small>
+                </div>
+              </div>
+              <div class="clock">02:41</div>
+            </div>
+
+            <div class="mini-board" aria-hidden="true">
+              <div class="mini-sq dark">♜</div>
+              <div class="mini-sq light"></div>
+              <div class="mini-sq dark">♝</div>
+              <div class="mini-sq light">♛</div>
+              <div class="mini-sq light"></div>
+              <div class="mini-sq dark">♟</div>
+              <div class="mini-sq light"></div>
+              <div class="mini-sq dark">♟</div>
+              <div class="mini-sq dark"></div>
+              <div class="mini-sq light">♞</div>
+              <div class="mini-sq dark"></div>
+              <div class="mini-sq light">♙</div>
+              <div class="mini-sq light">♘</div>
+              <div class="mini-sq dark"></div>
+              <div class="mini-sq light">♕</div>
+              <div class="mini-sq dark">♔</div>
+            </div>
+
+            <div class="player-row active">
+              <div class="player-info">
+                <div class="avatar accent-bg">N</div>
+                <div>
+                  <strong>Nadia_Blitz</strong>
+                  <small>Elo 1240</small>
+                </div>
+              </div>
+              <div class="clock clock-active">02:54</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kenapa Catur -->
+    <section id="alasan" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Mind Sport Modern</span>
+          <h2>Kenapa Anak Muda Makin Suka Catur?</h2>
+          <p>
+            Dari streamer sampai tongkrongan kafe, catur jadi tren baru buat seru-seruan sekaligus
+            bikin otak tetap tajam.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="feature-card">
+            <div class="icon-box">⚡</div>
+            <h3>Cepat &amp; Adrenalin Tinggi</h3>
+            <p>
+              Mode <em>Blitz</em> 3–5 menit bikin setiap langkah penuh tensi. Seru dimainkan di sela
+              jam istirahat atau pas lagi nongkrong.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box">🧠</div>
+            <h3>Gym untuk Otak &amp; Fokus</h3>
+            <p>
+              Melatih pengambilan keputusan di bawah tekanan, membaca pola, dan berpikir dua langkah
+              lebih maju dalam hidup sehari-hari.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box">☕</div>
+            <h3>Nongkrong Jadi Lebih Seru</h3>
+            <p>
+              Nggak cuma scroll HP bareng. Bawa satu papan catur ke kedai kopi, obrolan langsung
+              cair dan penuh tawa.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box">🤝</div>
+            <h3>Komunitas Anti-Gatekeeping</h3>
+            <p>
+              Baru tahu cara jalan bidak? Aman! Ada sesi belajar bareng mentor sebaya dan sparring
+              sesuai level kemampuanmu.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mini Puzzle Interaktif -->
+    <section id="puzzle" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Tantangan Interaktif</span>
+          <h2>Buktikan Instingmu: Skakmat 1 Langkah!</h2>
+          <p>
+            Giliran <strong>Putih</strong> jalan. Klik bidak Putih yang ingin kamu gerakkan, lalu klik
+            kotak tujuan untuk menyelesaikan skakmat!
+          </p>
+        </div>
+
+        <div class="puzzle-wrapper">
+          <div class="board-container">
+            <div id="chessBoard" class="chess-board" role="grid" aria-label="Papan catur tantangan"></div>
+          </div>
+
+          <div class="puzzle-panel">
+            <div class="puzzle-meta">
+              <span class="puzzle-badge" id="puzzleNumber">Soal 1 / 3</span>
+              <span class="puzzle-level" id="puzzleTheme">Back-Rank Mate</span>
+            </div>
+
+            <h3 id="puzzleTitle">Skakmat Baris Belakang</h3>
+            <p id="puzzleDesc" class="puzzle-desc">
+              Raja Hitam terjebak di balik barisan pionnya sendiri. Temukan langkah Benteng Putih
+              untuk langsung menutup permainan!
+            </p>
+
+            <div id="puzzleStatus" class="puzzle-status" aria-live="polite">
+              Pilih bidak Putih di papan untuk memulai langkah.
+            </div>
+
+            <div class="puzzle-controls">
+              <button type="button" id="hintBtn" class="btn btn-outline btn-sm">
+                Lihat Petunjuk
+              </button>
+              <button type="button" id="resetPuzzleBtn" class="btn btn-outline btn-sm">
+                Ulangi Soal
+              </button>
+              <button type="button" id="nextPuzzleBtn" class="btn btn-primary btn-sm">
+                Soal Berikutnya →
+              </button>
+            </div>
+
+            <div class="puzzle-score">
+              <span>Skor Terselesaikan:</span>
+              <strong id="solvedCount">0 / 3</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Jadwal Event -->
+    <section id="event" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Agenda Komunitas</span>
+          <h2>Jadwal Mabar &amp; Turnamen Terdekat</h2>
+          <p>Pilih kegiatan yang cocok sama jadwal dan gaya mainmu.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter kategori event">
+          <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+          <button type="button" class="filter-btn" data-filter="offline">Offline</button>
+          <button type="button" class="filter-btn" data-filter="online">Online</button>
+          <button type="button" class="filter-btn" data-filter="pemula">Ramah Pemula</button>
+        </div>
+
+        <div class="events-grid" id="eventsGrid">
+          <article class="event-card" data-category="offline pemula">
+            <div class="event-top">
+              <span class="event-tag tag-offline">Offline • Pemula</span>
+              <span class="event-date">Jumat, 19:00 WIB</span>
+            </div>
+            <h3>Coffee &amp; Chess Night</h3>
+            <p class="event-loc">📍 Kopi Ruang Tengah, Jakarta Selatan</p>
+            <p class="event-info">
+              Main santai 5+3, belajar pembukaan dasar bareng teman baru, bebas pinjam papan.
+            </p>
+            <div class="event-footer">
+              <span class="slot">Sisa 8 slot</span>
+              <button type="button" class="btn btn-sm btn-outline join-event-btn" data-event="Coffee &amp; Chess Night">
+                Daftar Event
+              </button>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="online">
+            <div class="event-top">
+              <span class="event-tag tag-online">Online • Blitz</span>
+              <span class="event-date">Sabtu, 20:00 WIB</span>
+            </div>
+            <h3>Arena Blitz Malam Minggu</h3>
+            <p class="event-loc">🌐 Arena Online CaturMuda</p>
+            <p class="event-info">
+              Format Swiss 7 babak (3+2). Adu cepat taktik dengan pemain muda se-Indonesia!
+            </p>
+            <div class="event-footer">
+              <span class="slot">Terbuka</span>
+              <button type="button" class="btn btn-sm btn-outline join-event-btn" data-event="Arena Blitz Malam Minggu">
+                Daftar Event
+              </button>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="offline">
+            <div class="event-top">
+              <span class="event-tag tag-offline">Offline • Rapid</span>
+              <span class="event-date">Minggu, 15:30 WIB</span>
+            </div>
+            <h3>Sunday Campus Chess Jam</h3>
+            <p class="event-loc">📍 Taman Kota &amp; Co-Working Bandung</p>
+            <p class="event-info">
+              Format Rapid 10+0 buat kamu yang suka mikir lebih dalam, plus diskusi endgame.
+            </p>
+            <div class="event-footer">
+              <span class="slot">Sisa 5 slot</span>
+              <button type="button" class="btn btn-sm btn-outline join-event-btn" data-event="Sunday Campus Chess Jam">
+                Daftar Event
+              </button>
+            </div>
+          </article>
+
+          <article class="event-card" data-category="online pemula">
+            <div class="event-top">
+              <span class="event-tag tag-pemula">Online • Kelas Pemula</span>
+              <span class="event-date">Rabu, 19:30 WIB</span>
+            </div>
+            <h3>Bootcamp Taktik: Anti-Blunder</h3>
+            <p class="event-loc">🌐 Discord &amp; Live Board</p>
+            <p class="event-info">
+              Kupas pola skakmat dasar, pin, fork, dan cara menjaga bidak supaya nggak sering blunder.
+            </p>
+            <div class="event-footer">
+              <span class="slot">Gratis</span>
+              <button type="button" class="btn btn-sm btn-outline join-event-btn" data-event="Bootcamp Taktik: Anti-Blunder">
+                Daftar Event
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form Gabung Komunitas -->
+    <section id="gabung" class="section section-alt">
+      <div class="container join-grid">
+        <div class="join-copy">
+          <span class="section-tag">Mulai Langkah Pertamamu</span>
+          <h2>Gabung Komunitas CaturMuda Sekarang</h2>
+          <p>
+            Isi form singkat ini buat masuk grup mabar, dapet info turnamen mingguan, dan kenalan
+            sama pemain catur seumuranmu.
+          </p>
+          <ul class="benefit-list">
+            <li>✓ Akses grup diskusi &amp; sparring harian</li>
+            <li>✓ Jadwal kopdar &amp; turnamen gratis tiap minggu</li>
+            <li>✓ Materi taktik pemula biar cepat paham pola</li>
+          </ul>
+        </div>
+
+        <div class="join-form-card">
+          <form id="joinForm" novalidate>
+            <div class="form-group">
+              <label for="memberName">Nama / Nickname</label>
+              <input
+                type="text"
+                id="memberName"
+                name="memberName"
+                placeholder="Contoh: Dimas / Dimas_Kuda"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="memberLevel">Level Bermain Saat Ini</label>
+              <select id="memberLevel" name="memberLevel" required>
+                <option value="">Pilih level kamu...</option>
+                <option value="Pemula (Baru belajar gerak bidak)">Pemula (Baru belajar gerak bidak)</option>
+                <option value="Kasual (Sudah paham aturan dasar)">Kasual (Sudah paham aturan dasar)</option>
+                <option value="Aktif Blitz/Rapid (Elo 1000+)">Aktif Blitz/Rapid (Elo 1000+)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="memberInterest">Kegiatan yang Diminati</label>
+              <input
+                type="text"
+                id="memberInterest"
+                name="memberInterest"
+                placeholder="Contoh: Coffee &amp; Chess Night / Belajar Taktik"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="memberContact">Instagram atau WhatsApp</label>
+              <input
+                type="text"
+                id="memberContact"
+                name="memberContact"
+                placeholder="Contoh: @dimas.catur atau 0812xxxx"
+                required
+              />
+            </div>
+
+            <p id="formError" class="form-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Daftar &amp; Gabung Komunitas
+            </button>
+          </form>
+
+          <div id="formSuccess" class="form-success" hidden>
+            <div class="success-icon">♞</div>
+            <h3>Selamat Bergabung di CaturMuda!</h3>
+            <p id="successDetail"></p>
+            <button type="button" id="resetFormBtn" class="btn btn-outline btn-sm">
+              Daftarkan Teman Lain
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="brand-text">Catur<span>Muda</span></strong>
+        <p>Gerakan catur modern untuk anak muda Indonesia.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#alasan">Tentang</a>
+        <a href="#puzzle">Puzzle</a>
+        <a href="#event">Event</a>
+        <a href="#gabung">Gabung</a>
+      </div>
+      <p class="copyright">© 2026 CaturMuda. Dibuat untuk mempromosikan olahraga otak.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
